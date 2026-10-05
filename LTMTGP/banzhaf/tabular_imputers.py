@@ -162,7 +162,7 @@ class MarginalImputer:
         if len(self.background_repeat) != len(x) * self.n_background:
             self.background_repeat = self.background.repeat(len(x), 1)
 
-        # Prepare x and S.
+       
         x_tiled = x.unsqueeze(1).repeat(1, self.n_background, 1).reshape(
             len(x) * self.n_background, -1)
         S_tiled = S.unsqueeze(1).repeat(1, self.n_background, 1).reshape(

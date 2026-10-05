@@ -121,7 +121,7 @@ class Surrogate:
             torch.utils.data.Dataset).
           batch_size: minibatch size.
           max_epochs: maximum training epochs.
-          loss_fn: loss function (e.g., fastshap.KLDivLoss).
+          loss_fn: loss function (e.g., torch.nn.MSELoss).
           validation_samples: number of samples per validation example.
           validation_batch_size: validation minibatch size.
           lr: initial learning rate.
@@ -278,7 +278,7 @@ class Surrogate:
           original_model: original predictive model (e.g., torch.nn.Module).
           batch_size: minibatch size.
           max_epochs: maximum training epochs.
-          loss_fn: loss function (e.g., fastshap.KLDivLoss).
+          loss_fn: loss function (e.g., torch.nn.MSELoss).
           validation_samples: number of samples per validation example.
           validation_batch_size: validation minibatch size.
           lr: initial learning rate.
